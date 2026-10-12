@@ -1,20 +1,26 @@
 # LD2412 Integration for SmartHomeShop.io
 
-This repository provides integration and support for the HLK‑LD2412 mmWave human presence sensor within SmartHomeShop.io products. It includes the code and components required to interface the LD2412 with supported hardware and firmware stacks used across our devices.
+> [!IMPORTANT]
+> This repository is deprecated and archived. Current SmartHomeShop firmware
+> uses ESPHome's native LD2412 component directly; no supported product depends
+> on code from this repository.
 
-## Availability
+## Current implementation
 
-At this moment, the LD2412 is available in the SmartHomeShop.io lineup via the CeilSense in‑ceiling smart sensor from CeilSense.nl. CeilSense leverages the LD2412 for reliable, room‑scale presence detection and smart‑home automations.
+UltimateSensor, UltimateSensor Mini, CeilSense and WallSense firmware that use
+an LD2412 configure the native ESPHome `ld2412` component in their own product
+repository. This keeps the firmware aligned with ESPHome updates and avoids a
+second, diverging LD2412 implementation.
 
-- Product: [CeilSense (CeilSense.nl)](https://ceilsense.nl/)
-- Store: [SmartHomeShop.io](https://smarthomeshop.io/)
+Use the official [ESPHome LD2412 documentation](https://esphome.io/components/sensor/ld2412/)
+for configuration details.
 
-## Scope
+## Repository status
 
-This repository focuses on:
+- Read-only historical repository
+- No new firmware releases are planned here
+- No production SmartHomeShop dependency should reference this repository
+- Product-specific LD2412 changes belong in the corresponding product firmware
+  repository
 
-- Integrating the HLK‑LD2412 presence sensor via UART on supported microcontroller platforms
-- Providing reusable components and building blocks for firmware projects
-- Ensuring a clean and maintainable codebase for product integrations
-
-For detailed product specifications, installation instructions, and end‑user documentation, please refer to the product pages linked above.
+The commit history remains available for reference.
